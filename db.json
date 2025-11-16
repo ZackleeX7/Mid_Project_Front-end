@@ -1,0 +1,25 @@
+{
+  "profile": {
+    "name": "Zacklee Hongjoyo",
+    "title": "Mahasiswa Informatika",
+    "summary": "Saya mahasiswa Universitas Klabat. Fakultas ilmu komputer, jurusan informatika.",
+    "location": "Manado, Sulawesi Utara",
+    "foto": "/Zacklee.jpg"
+  },
+  "skills": [
+    { "name": "HTML", "level": "Beginner" },
+    { "name": "CSS", "level": "Beginner" },
+    { "name": "JavaScript", "level": "Beginner" },
+    { "name": "React", "level": "Beginner" }
+  ],
+  "projects": [
+    {
+      "name": "Website CV Kuliah",
+      "desc": "Membuat personal website/CV pribadi menggunakan react app (vite + tailwind)."
+    }
+  ],
+  "contact": {
+    "email": "S22310026@student.unklab.ac.id",
+    "phone": "+62-813-4262-0079"
+  }
+}
